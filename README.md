@@ -22,7 +22,7 @@ The full guide is [GUIDE.md](GUIDE.md) ([Russian](GUIDE.ru.md)). Coming from TTW
 - xNVSE
 - JIP LN NVSE Plugin
 
-It has no fixed list of TTWVR versions: it looks for the places it needs when the game starts, and leaves alone what it does not recognise. This version was checked against the TTWVR 1.3.1 hotfix 1 and hotfix 2 files with airblack's test program.
+It has no fixed list of TTWVR versions: it looks for the places it needs when the game starts, and leaves alone what it does not recognise. This version was checked against the TTWVR 1.3.2 hotfix 5, 1.3.1 hotfix 2, 1.3.1 hotfix 1 and 1.3 hotfix 4 files with an extended version of airblack's test program.
 
 ## Install
 
